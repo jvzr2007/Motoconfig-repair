@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tabla accesible de comparación de motores de MotoConfig & Repair.">
+  <title>Tabla comparativa | MotoConfig & Repair</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-mark">MC</span><span><strong>MotoConfig</strong><small>&amp; Repair</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="../index.html">Inicio</a>
+      <a class="active" href="../catalogo.html" aria-current="page">Catálogo</a>
+      <a href="../motor.html">Motor destacado</a>
+    </nav>
+    <a class="header-button" href="../catalogo.html">Volver al catálogo</a>
+  </header>
+
+  <main id="contenido" class="section">
+    <header class="page-intro">
+      <p class="eyebrow">Tema 3.1 · Tabla de datos complejos</p>
+      <h1>Comparativa de motores y componentes</h1>
+      <p>Esta tabla relaciona cada motor base con sus características principales, referencias técnicas, piezas compatibles y acceso a su configuración personalizada.</p>
+    </header>
+
+    <div class="table-wrap complex-table-wrap">
+      <table class="complex-table">
+        <caption>Comparativa de motores base de MotoConfig &amp; Repair</caption>
+        <colgroup>
+          <col class="motor-column">
+          <col span="6">
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">Motor base</th>
+            <th scope="col">Cilindrada</th>
+            <th scope="col">Rendimiento</th>
+            <th scope="col">Precio base</th>
+            <th scope="col">Referencia técnica</th>
+            <th scope="col">Componentes compatibles</th>
+            <th scope="col">Configuración</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">MC Street 125</th>
+            <td tabindex="0">125 cc</td>
+            <td tabindex="0">Estándar</td>
+            <td tabindex="0">1.850 €</td>
+            <td tabindex="0">Honda CBF 125 · monocilíndrico</td>
+            <td tabindex="0">Kit de juntas, inyector 125 cc, bujía urbana</td>
+            <td><a class="details-link" href="../configurador.html?motor=street">Configurar</a></td>
+          </tr>
+          <tr>
+            <th scope="row">MC Trail 300</th>
+            <td tabindex="0">300 cc</td>
+            <td tabindex="0">Rendimiento</td>
+            <td tabindex="0">3.450 €</td>
+            <td tabindex="0">Kawasaki Ninja 300 EX300 · 296 cc</td>
+            <td tabindex="0">Pistón forjado, árbol de levas Trail, inyector 300 cc</td>
+            <td><a class="details-link" href="../configurador.html?motor=trail">Configurar</a></td>
+          </tr>
+          <tr>
+            <th scope="row">MC Racing 600</th>
+            <td tabindex="0">600 cc</td>
+            <td tabindex="0">Alto rendimiento</td>
+            <td tabindex="0">6.900 €</td>
+            <td tabindex="0">Honda V5 MotoGP · referencia de competición</td>
+            <td tabindex="0">Cigüeñal reforzado, inyector 600 cc, centralita programable</td>
+            <td><a class="details-link" href="../configurador.html?motor=racing">Configurar</a></td>
+          </tr>
+          <tr>
+            <th scope="row">MC Turbo 2.0 EA888</th>
+            <td tabindex="0">2.000 cc</td>
+            <td tabindex="0">EA888 turbo</td>
+            <td tabindex="0">8.750 €</td>
+            <td tabindex="0">Volkswagen/Audi EA888 · 4 cilindros turbo</td>
+            <td tabindex="0">Turbocompresor IS38, intercooler, inyectores, ECU</td>
+            <td><a class="details-link" href="../configurador.html?motor=turbo">Configurar</a></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Resumen</th>
+            <td colspan="6">4 motores comparados · referencias técnicas y configurador personalizado</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <section class="table-explanation" aria-labelledby="decision-title">
+      <h2 id="decision-title">Cómo interpretar la tabla</h2>
+      <p>La primera columna identifica cada fila mediante <code>scope="row"</code>. Los encabezados superiores identifican las columnas mediante <code>scope="col"</code>. Al recorrer las celdas con Tab, el foco visible permite localizar la información; un lector de pantalla puede relacionar cada dato con su motor y su característica.</p>
+      <p><a class="details-link" href="../catalogo.html">Volver al catálogo →</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 MotoConfig &amp; Repair</span><span>Práctica 3.1 · Tabla accesible</span></footer>
+</body>
+</html>

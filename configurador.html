@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Configurador personalizado de motores de MotoConfig & Repair.">
+  <title>Configurador de motor | MotoConfig &amp; Repair</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/configurador.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">MC</span><span><strong>MotoConfig</strong><small>&amp; Repair</small></span></a><nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a class="active" href="catalogo.html" aria-current="page">Catálogo</a><a href="motor.html">Motor destacado</a></nav><a class="header-button" href="catalogo.html">Volver al catálogo</a></header>
+  <main class="section configurator">
+    <header class="page-intro"><p class="eyebrow">Configuración personalizada</p><h1 id="config-title">Configura tu motor</h1><p id="config-description">Selecciona piezas compatibles y consulta el precio estimado en tiempo real.</p></header>
+    <div class="configurator-layout">
+      <section class="model-panel" aria-labelledby="model-title">
+        <div class="model-stage">
+          <div class="engine-model" aria-hidden="true"><span class="engine-head"></span><span class="engine-cylinder"></span><span class="engine-case"></span><span class="engine-detail"></span><span class="engine-base"></span></div>
+        </div>
+        <h2 id="model-title">Vista 3D conceptual</h2>
+        <p class="model-note">Modelo visual interactivo del conjunto del motor. Puedes girarlo con el control para explorar la configuración.</p>
+        <label class="range-label" for="model-rotation">Rotación del modelo <output id="rotation-value" for="model-rotation">0°</output></label>
+        <input id="model-rotation" type="range" min="-25" max="25" value="0">
+      </section>
+      <section class="options-panel" aria-labelledby="options-title">
+        <h2 id="options-title">Piezas compatibles</h2>
+        <form id="parts-form"></form>
+        <aside class="price-summary" aria-live="polite">
+          <p>Motor base <span id="base-price">0 €</span></p>
+          <p>Piezas seleccionadas <span id="parts-price">0 €</span></p>
+          <strong>Total estimado <span id="total-price">0 €</span></strong>
+        </aside>
+        <p id="selected-summary" class="selected-summary">No has añadido piezas.</p>
+        <a class="button light" href="catalogo.html">Elegir otro motor</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><span>© 2026 MotoConfig &amp; Repair</span><span><a href="catalogo.html">Catálogo</a> · <a href="index.html">Inicio</a></span></footer>
+</body>
+</html>
