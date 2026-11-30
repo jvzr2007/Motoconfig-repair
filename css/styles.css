@@ -151,11 +151,12 @@ main section[id],main article[id]{scroll-margin-top:96px}
   .hero-copy .lead{animation:rise-in .62s .17s both}
   .hero-copy .actions{animation:rise-in .62s .24s both}
   .hero-image{animation:image-in .8s .08s cubic-bezier(.2,.7,.2,1) both}
-  .feature-card,.catalog-card,.detail-card,.gallery-card,.model-panel,.options-panel,.license-note,.table-explanation{animation:rise-in .62s cubic-bezier(.2,.7,.2,1) both}
-  .feature-grid>:nth-child(2),.catalog-grid>:nth-child(2),.gallery-grid>:nth-child(2),.detail-layout>:nth-child(2){animation-delay:.1s}
-  .feature-grid>:nth-child(3),.catalog-grid>:nth-child(3),.gallery-grid>:nth-child(3){animation-delay:.18s}
-  .catalog-grid>:nth-child(4){animation-delay:.24s}
 }
+.reveal-on-scroll{opacity:0;transform:translateY(24px) scale(.99);transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1);will-change:opacity,transform}
+.reveal-on-scroll.is-visible{opacity:1;transform:none;will-change:auto}
+.feature-grid>.reveal-on-scroll:nth-child(2),.catalog-grid>.reveal-on-scroll:nth-child(2),.gallery-grid>.reveal-on-scroll:nth-child(2){transition-delay:.08s}
+.feature-grid>.reveal-on-scroll:nth-child(3),.catalog-grid>.reveal-on-scroll:nth-child(3),.gallery-grid>.reveal-on-scroll:nth-child(3){transition-delay:.16s}
+.catalog-grid>.reveal-on-scroll:nth-child(4){transition-delay:.22s}
 @media(hover:hover) and (pointer:fine){
   .feature-card:hover,.catalog-card:hover,.detail-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px #14203316;border-color:#cdd8f5}
   .catalog-card:hover img,.gallery-card:hover img{transform:scale(1.045)}
@@ -168,4 +169,5 @@ main section[id],main article[id]{scroll-margin-top:96px}
 }
 @media(prefers-reduced-motion:reduce){
   .site-header nav a,.gallery-card img,.gallery-card{transition:none}
+  .reveal-on-scroll,.reveal-on-scroll.is-visible{opacity:1;transform:none;transition:none}
 }
